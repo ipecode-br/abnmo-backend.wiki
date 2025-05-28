@@ -27,7 +27,7 @@ Todas as respostas de erro devem seguir o seguinte formato:
 json
 
 🔍 Exemplo (Erro no login):
-
+```
 {
   "success": false,
   "message": "Credenciais inválidas",
