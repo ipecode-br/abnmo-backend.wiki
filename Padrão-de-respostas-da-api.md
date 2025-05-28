@@ -9,19 +9,35 @@ Este documento descreve o padrão de respostas para as rotas da API, garantindo 
 Todas as requisições bem-sucedidas devem retornar o seguinte formato:
 
 ```json
+
+🔍 Exemplo (Login bem-sucedido):
+
 {
   "success": true,
-  "message": "Mensagem descritiva do sucesso",
+  "message": "Login realizado com sucesso",
   "data": {
-    // Dados retornados pela operação
+    "access_token": "jwt-token-aqui"
   }
 }
+````
+❌ Resposta de Erro
 
-Todas as respostas de erro devem seguir este formato:
+Todas as respostas de erro devem seguir o seguinte formato:
 
 json
+
+🔍 Exemplo (Erro no login):
+
 {
   "success": false,
-  "message": "Mensagem descritiva do erro",
-  "data":null
+  "message": "Credenciais inválidas",
+  "data": null
 }
+```
+ℹ️ O campo message pode conter mensagens específicas de erro, como:
+
+"Email não cadastrado"
+
+"Senha incorreta"
+
+"Erro interno no servidor"
